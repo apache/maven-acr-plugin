@@ -19,17 +19,10 @@ under the License.
 
 # Agent Guide for maven-acr-plugin
 
-This file is read by automated agents (security scanners, code
-analyzers, AI assistants) operating on this repository.
-
 ## Security
 
-Security model: [SECURITY.md](./SECURITY.md)
-
-Agents that scan this repository should consult `SECURITY.md` and the
-threat model it links before reporting issues.
-
-Points at the Apache Maven family umbrella security model.
+Read [SECURITY.md](./SECURITY.md) and the linked threat model before reporting findings.
+Report suspected vulnerabilities privately.
 
 ## Coding
 
@@ -48,3 +41,8 @@ tests on another Maven, pass `-Dinvoker.mavenHome=<path>`.
 The `app-client` packaging and dependency type are JSR-330 components in
 `org.apache.maven.plugins.acr.internal`, indexed by `sisu-maven-plugin`;
 there is no `META-INF/plexus/components.xml`.
+
+## Regression checks
+
+Verify the application client archive contains the expected main class and deployment
+descriptor.

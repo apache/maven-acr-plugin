@@ -36,3 +36,5 @@ packaging and dependency type, and the `acr:acr` goal that packages them.
 mvn verify                # unit tests
 mvn -Prun-its verify      # unit and integration tests
 ```
+
+See [AGENTS.md](AGENTS.md) for project-specific regression checks.
